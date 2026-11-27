@@ -1,3 +1,6 @@
+Ai_Intelligent_Complaint-_Management_System
+AI project with local ai implementation as well as cloud ai
+
 # Intelligent Complaint Management System
 
 A local college complaint application for students and administrators. Students submit a title, description and location. A Python service asks a locally installed Qwen model through Ollama to check whether the report is actionable and, when it passes, suggest its category and urgency. Spring Boot calculates priority, assigns a department and stores the result in MySQL. An administrator can change any AI suggestion and manage the complaint through resolution.
